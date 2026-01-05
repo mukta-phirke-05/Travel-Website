@@ -10,7 +10,7 @@ const Facilities = (props) => {
       </div>
       <div className='flex flex-col'>
         <h1 className='text-black font-bold text-base flex items-center justify-center'>{props.facility}</h1>
-        <h3 className='px-3 text-gray-600 text-sm'>{props.description}</h3>
+        <h3 className='px-3 text-gray-600 text-center text-sm'>{props.description}</h3>
       </div>
  
     </div>

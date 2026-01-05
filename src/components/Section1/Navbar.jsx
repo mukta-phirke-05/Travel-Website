@@ -4,7 +4,7 @@ import 'remixicon/fonts/remixicon.css'
 
 const Navbar = () => {
     return (
-        <div className='flex justify-between px-6 py-3 items-center bg-gray-100'>
+        <div className="fixed top-0 left-0 w-full flex justify-between px-6 py-3 items-center bg-gray-100 z-50">
             <div className='text-2xl font-bold '>
                 <h1>island*</h1>
             </div>
